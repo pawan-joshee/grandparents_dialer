@@ -38,7 +38,7 @@ A simple, intuitive contact dialer app specifically designed for elderly users w
 
 ## 📥 Download
 
-**APK Download**: [Get the latest APK here]({https://drive.google.com/file/d/1fzF3XyPAYK2PLodP3SFToJvCOmqEPPr-/view?usp=sharing})
+**APK Download**: [Get the latest APK here](https://drive.google.com/file/d/1fzF3XyPAYK2PLodP3SFToJvCOmqEPPr-/view?usp=sharing)
 
 *Play Store release coming soon!*
 
